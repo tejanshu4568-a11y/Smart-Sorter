@@ -1,0 +1,1 @@
+Data engineering involves building ETL pipelines using Python and SQL to manage large datasets.
